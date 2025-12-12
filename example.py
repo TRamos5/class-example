@@ -13,7 +13,7 @@ health = 50
 if choice == "potion":
   health = health + health
 elif choice == "sword":
-  strength = strength + 20
+  strength = strength + 30
 elif choice == "poison":
   health = health - 20
 elif choice == "shield":
