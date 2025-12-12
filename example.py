@@ -16,6 +16,8 @@ elif choice == "sword":
   strength = strength + 20
 elif choice == "poison":
   health = health - 20
+elif choice == "shield":
+  strength = strength + 10
 else:
   print("Didn't choose any of the 3 options. Oh NO!")
   health = health - 50
